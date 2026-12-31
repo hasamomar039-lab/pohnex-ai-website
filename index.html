@@ -283,7 +283,7 @@ footer h3{color:#fff;font-size:1rem;margin-bottom:16px}
     <div class="voice-note reveal">
       <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg></span>
       <p data-i18n="voiceNote"><b>Text and voice, naturally.</b> The goal: a written question receives a written answer, and a spoken question receives a spoken answer — in the same language you used.</p>
-      <span class="status st-dev" data-status="dev">In development</span>
+      <span class="status st-tested" data-status="tested">Tested</span>
     </div>
   </div>
 </section>
@@ -418,8 +418,8 @@ free:'<path d="M12 2v20M17 6.5c-.8-1.2-2.7-2-5-2-3 0-5 1.6-5 3.7 0 5.3 10 2.9 10
 function icon(n,s){return '<svg width="'+(s||24)+'" height="'+(s||24)+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICONS[n]+'</svg>'}
 var STATUS_ORDER={tested:'st-tested',dev:'st-dev',planned:'st-planned'};
 var LANG_STATUS=['tested','dev','dev','dev','planned'];
-var KNOW_STATUS=['dev','tested','dev','dev','dev','dev','dev'];
-var ARCH_STATUS=['dev','dev','tested','tested','dev','planned','planned','dev','planned','planned','dev','planned'];
+var KNOW_STATUS=['dev','tested','dev','dev','dev','dev','tested'];
+var ARCH_STATUS=['tested','tested','tested','tested','tested','planned','planned','dev','planned','planned','dev','planned'];
 </script>
 <script>
 var I18N={
@@ -485,7 +485,7 @@ steps:[['Work has started','The foundation is being built: the model, the knowle
 ['Building & testing now','Languages, books and the smart agent are developed and tested step by step.',1],
 ['Strengthening','More knowledge, stronger languages and wider abilities, verified before release.',0],
 ['Introduced when ready','POHNEX will be presented to the world when it is truly ready — coming soon.',0]]},
-ps:{dir:'rtl',status:{tested:'ازمويل شوی',dev:'تر جوړېدو لاندې',planned:'پلان شوی'},
+ps:{dir:'rtl',status:{tested:'ټېسټ شو',dev:'تر جوړېدو لاندې',planned:'پلان شوی'},
 t:{navAbout:'پېژندنه',navLang:'ژبې',navKnow:'پوهه',navTech:'ټېکنالوژي',navAgent:'هوښيار استازی',navVision:'لید',navStatus:'جوړېدنه',
 devStatus:'تر جوړېدو لاندې — ډېر ژر',slogan:'يو مغز. يو چټ. هر قانوني کار.',
 heroLead:'يو اسلامي مصنوعي ذهانت چې لومړی د پښتو لپاره جوړېږي — ديني او دنيوي پوهه، کتابونه او ساينس، څېړنه او ګټور ډيجيټل کارونه په يو هوښيار نظام کې سره يوځای کوي.',
