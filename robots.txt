@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hasamomar039-lab.github.io/pohnex-ai-website/sitemap.xml
