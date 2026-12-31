@@ -1,3 +1,8 @@
+# Note: crawlers only read robots.txt at the host root
+# (https://hasamomar039-lab.github.io/robots.txt), not this
+# GitHub Pages project path. Submit the sitemap in Google
+# Search Console for discovery. Nothing here blocks crawling.
 User-agent: *
 Allow: /
+
 Sitemap: https://hasamomar039-lab.github.io/pohnex-ai-website/sitemap.xml
